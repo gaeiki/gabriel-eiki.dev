@@ -12,6 +12,12 @@
     "level": 80
   },
   {
+    "name": "Linux",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg",
+    "mainColor": "#F34F29",
+    "level": 80
+  },
+  {
     "name": "JQuery",
     "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-plain.svg",
     "mainColor": "#0868AC",
