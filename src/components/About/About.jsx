@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import profilePhoto from "../../assets/Profile.jpeg";
 import { BsFillCloudArrowDownFill, BsFillEnvelopeAtFill } from "react-icons/bs";
-import curriculo from "../../assets/Currículo Gabriel Eiki - Desenvolvedor.pdf";
+import curriculo from "../../assets/Currículo Gabriel Eiki Oshiro - Desenvolvedor.pdf";
 
 export default function About() {
   const { t } = useTranslation();

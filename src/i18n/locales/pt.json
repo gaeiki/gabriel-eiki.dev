@@ -2,6 +2,7 @@
   "nav": {
     "home": "Início",
     "about": "Sobre",
+    "experience": "Experiência",
     "portfolio": "Projetos",
     "skills": "Habilidades",
     "contact": "Contato"
@@ -23,6 +24,46 @@
     "bio": "Olá! Meu nome é Gabriel e sou um desenvolvedor front-end em constante evolução. Desde que me formei em Engenharia Mecatrônica, tenho me dedicado ao estudo e prática das linguagens e ferramentas do desenvolvimento web, com ênfase no React. Minha missão é utilizar meu conhecimento e habilidades para criar interfaces e tecnologias que possam fazer a diferença na vida das pessoas. Estou sempre aberto a novos desafios e oportunidades de aprendizado, e espero poder contribuir para projetos incríveis no futuro. Se tiver interesse em conversar me chame nas minhas redes, será um prazer! 👋",
     "resume": "Currículo",
     "email": "E-mail"
+  },
+  "experience": {
+    "title": "Experiência Profissional",
+    "subtitle": "Minha trajetória atuando com desenvolvimento de software, automação industrial e tecnologias de dados.",
+    "currentBadge": "Atual",
+    "items": {
+      "reivax": {
+        "role": "Assistente de P&D",
+        "period": "Dez 2025 – Atual",
+        "summary": "Desenvolvimento full-stack de software para IHMs industriais baseadas em Linux voltadas ao controle, supervisão e regulação de geração de energia elétrica.",
+        "highlights": [
+          "Desenvolvimento e modernização de interfaces para IHMs industriais com React, TypeScript e Electron, além de design e prototipação no Figma.",
+          "Construção de back-end em Python com PostgreSQL e Redis, integrando comunicação com hardwares reguladores via protocolos industriais (Modbus e IEC 61850 / MMS).",
+          "Estruturação de infraestrutura em containers Docker para execução dos serviços em ambiente Linux embarcado.",
+          "Automação de processos de qualidade e entregas contínuas através de pipelines CI/CD no GitLab."
+        ]
+      },
+      "brametec": {
+        "role": "Desenvolvedor de Software",
+        "period": "Set 2023 – Nov 2025",
+        "summary": "Criação e manutenção full-stack de plataformas web e sistemas integrados para gerenciamento de estoque em armários automatizados.",
+        "highlights": [
+          "Desenvolvimento de interfaces front-end para armários automatizados e plataformas web com React, JavaScript, HTML, CSS e prototipação no Figma.",
+          "Desenvolvimento de APIs REST em Java e Kotlin com persistência em PostgreSQL e MySQL, incluindo concepção de microsserviço de autorização RBAC em Kotlin Multiplatform.",
+          "Implementação de soluções de comunicação com hardwares embarcados utilizando C/C++.",
+          "Colaboração ativa nas decisões técnicas, arquitetura e definição de soluções de produto."
+        ]
+      },
+      "horus": {
+        "role": "Analista de Geoprocessamento",
+        "period": "Jan 2020 – Set 2023",
+        "summary": "Análise de dados geoespaciais e desenvolvimento de soluções tecnológicas para mapeamento aéreo com drones.",
+        "highlights": [
+          "Análise e processamento de imagens de drone, satélite e bases de dados geoespaciais.",
+          "Desenvolvimento de soluções e fluxos de mapeamento aéreo utilizando drones.",
+          "Manipulação, análise e automação de dados geoespaciais com Python e QGIS.",
+          "Colaboração em projetos de visão computacional e aprendizado de máquina."
+        ]
+      }
+    }
   },
   "portfolio": {
     "title": "Projetos",
