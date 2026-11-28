@@ -12,7 +12,7 @@ export default function SkillsBelt({ i, skill }) {
               // }} Opção com círculo evolução
               className="w-20 aspect-square flex items-center justify-center rounded-full"
             >
-              <div className="text-6xl w-16 aspect-square bg-light-100 dark:bg-dark-100 rounded-full flex items-center justify-center duration-300">
+              <div className="text-6xl w-16 aspect-square bg-light-200 dark:bg-dark-300 rounded-full flex items-center justify-center duration-300">
                 <img
                   src={skill.src}
                   alt={skill.name}

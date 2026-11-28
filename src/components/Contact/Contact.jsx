@@ -1,11 +1,19 @@
 import { useTranslation } from "react-i18next";
-import { BsFillEnvelopeAtFill, BsInstagram, BsLinkedin, BsGithub } from "react-icons/bs";
+import {
+  BsFillEnvelopeAtFill,
+  BsInstagram,
+  BsLinkedin,
+  BsGithub,
+} from "react-icons/bs";
 
 export default function Contact() {
   const { t } = useTranslation();
 
   return (
-    <section id="contact" className="p-10 py-12">
+    <section
+      id="contact"
+      className="p-10 py-12 bg-light-200 dark:bg-dark-200 duration-300"
+    >
       <div className="flex flex-col items-center">
         <h3 className="titulo-secao">{t("contact.title")}</h3>
       </div>
@@ -26,7 +34,7 @@ export default function Contact() {
               className="flex gap-2 items-center hover:text-sky-500 transition-colors"
             >
               <BsLinkedin />
-              <span>Linkedin: Gabriel Eiki Oshiro</span>
+              <span>LinkedIn: Gabriel Eiki Oshiro</span>
             </a>
           </li>
           <li>

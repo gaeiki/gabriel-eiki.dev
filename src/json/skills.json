@@ -1,74 +1,98 @@
 [
-    {
-      "name": "HTML",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg",
-      "mainColor": "#E44D26",
-      "level": 90
-    },
-    {
-      "name": "CSS",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg",
-      "mainColor": "#1572B6",
-      "level": 90
-    },
-    {
-      "name": "JavaScript",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg",
-      "mainColor": "#F0DB4F",
-      "level": 90
-    },
-    {
-      "name": "TypeScript",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg",
-      "mainColor": "#007ACC",
-      "level": 70
-    },
-    {
-      "name": "ReactJS",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
-      "mainColor": "#61DAFB",
-      "level": 70
-    },
-    {
-      "name": "Java",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg",
-      "mainColor": "#EA2D2E",
-      "level": 60
-    },
-    {
-      "name": "Kotlin",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg",
-      "mainColor": "#EA2D2E",
-      "level": 60
-    },
-    {
-      "name": "NodeJS",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-plain.svg",
-      "mainColor": "#83CD29",
-      "level": 50
-    },
-    {
-      "name": "Git",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg",
-      "mainColor": "#F34F29",
-      "level": 80
-    },
-    {
-      "name": "PostgreSQL",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
-      "mainColor": "#FF7262",
-      "level": ""
-    },
-    {
-      "name": "MySQL",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg",
-      "mainColor": "#FF7262",
-      "level": ""
-    },
-    {
-      "name": "Figma",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg",
-      "mainColor": "#FF7262",
-      "level": ""
-    }
-  ]
+  {
+    "name": "ReactJS",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+    "mainColor": "#61DAFB",
+    "level": 70
+  },
+  {
+    "name": "Java",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg",
+    "mainColor": "#EA2D2E",
+    "level": 60
+  },
+  {
+    "name": "Kotlin",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg",
+    "mainColor": "#EA2D2E",
+    "level": 60
+  },
+  {
+    "name": "NodeJS",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-plain.svg",
+    "mainColor": "#83CD29",
+    "level": 50
+  },
+  {
+    "name": "Python",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+    "mainColor": "#407DAF",
+    "level": ""
+  },
+  {
+    "name": "Claude",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg",
+    "mainColor": "#D97757",
+    "level": ""
+  },
+  {
+    "name": "Antigravity",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/antigravity/antigravity-original.svg",
+    "mainColor": "#3581E5",
+    "level": ""
+  },
+  {
+    "name": "HTML",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg",
+    "mainColor": "#E44D26",
+    "level": 90
+  },
+  {
+    "name": "CSS",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg",
+    "mainColor": "#1572B6",
+    "level": 90
+  },
+  {
+    "name": "JavaScript",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
+    "mainColor": "#F0DB4F",
+    "level": 90
+  },
+  {
+    "name": "TypeScript",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
+    "mainColor": "#007ACC",
+    "level": 70
+  },
+  {
+    "name": "Git",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg",
+    "mainColor": "#F34F29",
+    "level": 80
+  },
+  {
+    "name": "PostgreSQL",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
+    "mainColor": "#FF7262",
+    "level": ""
+  },
+  {
+    "name": "MySQL",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg",
+    "mainColor": "#FF7262",
+    "level": ""
+  },
+  {
+    "name": "Docker",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg",
+    "mainColor": "#2496ED",
+    "level": ""
+  },
+  {
+    "name": "Figma",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg",
+    "mainColor": "#FF7262",
+    "level": ""
+  }
+]
