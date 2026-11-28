@@ -2,6 +2,7 @@
   "nav": {
     "home": "Home",
     "about": "About",
+    "experience": "Experience",
     "portfolio": "Projects",
     "skills": "Skills",
     "contact": "Contact"
@@ -23,6 +24,46 @@
     "bio": "Hello! My name is Gabriel and I am a constantly evolving front-end developer. Since graduating in Mechatronics Engineering, I have dedicated myself to studying and practicing web development tools and languages, with an emphasis on React. My mission is to use my knowledge and skills to create interfaces and technologies that make a real difference in people's lives. I am always open to new challenges and learning opportunities, and I look forward to contributing to incredible projects in the future. If you'd like to chat, feel free to reach out on my social media—it will be a pleasure! 👋",
     "resume": "Resume",
     "email": "Email"
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "subtitle": "My journey working across software development, industrial automation, and geospatial technologies.",
+    "currentBadge": "Current",
+    "items": {
+      "reivax": {
+        "role": "R&D Assistant",
+        "period": "Dec 2025 – Present",
+        "summary": "Full-stack software development for Linux-based industrial HMIs focused on control, supervision, and regulation of electric power generation.",
+        "highlights": [
+          "Development and modernization of industrial HMI interfaces using React, TypeScript, and Electron, alongside UI prototyping in Figma.",
+          "Back-end development in Python with PostgreSQL and Redis, integrating communication with power regulation hardware via industrial protocols (Modbus and IEC 61850 / MMS).",
+          "Containerized infrastructure setup with Docker to run back-end services on embedded Linux environments.",
+          "Quality assurance automation and continuous delivery through GitLab CI/CD pipelines."
+        ]
+      },
+      "brametec": {
+        "role": "Software Developer",
+        "period": "Sep 2023 – Nov 2025",
+        "summary": "Full-stack development and maintenance of web platforms and embedded integrations for inventory management in automated lockers.",
+        "highlights": [
+          "Front-end development for automated lockers and web platforms using React, JavaScript, HTML, CSS, and UI design in Figma.",
+          "REST API development in Java and Kotlin with PostgreSQL and MySQL, including co-designing an RBAC authorization microservice in Kotlin Multiplatform.",
+          "Implementation of communication solutions with embedded hardware using C/C++.",
+          "Active collaboration in technical decisions, architecture, and product solutions."
+        ]
+      },
+      "horus": {
+        "role": "Geoprocessing Analyst",
+        "period": "Jan 2020 – Sep 2023",
+        "summary": "Geospatial data analysis and development of aerial mapping technologies using drones.",
+        "highlights": [
+          "Analysis and processing of drone imagery, satellite data, and geospatial datasets.",
+          "Development of aerial mapping workflows and solutions with drones.",
+          "Manipulation, analysis, and automation of geospatial data using Python and QGIS.",
+          "Collaboration on computer vision and machine learning projects."
+        ]
+      }
+    }
   },
   "portfolio": {
     "title": "Projects",

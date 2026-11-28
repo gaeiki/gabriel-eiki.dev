@@ -12,6 +12,7 @@ export default function Navbar() {
   const menuLinks = [
     { name: t("nav.home"), link: "#home" },
     { name: t("nav.about"), link: "#about" },
+    { name: t("nav.experience"), link: "#experience" },
     { name: t("nav.portfolio"), link: "#portfolio" },
     { name: t("nav.skills"), link: "#skills" },
     { name: t("nav.contact"), link: "#contact" },
