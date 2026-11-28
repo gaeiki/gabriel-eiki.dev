@@ -17,17 +17,17 @@ export default function Skills() {
           {t("skills.proficiency")}
         </span>
       </div>
-      <div className="flex items-center justify-center mt-4 flex-wrap">
+      <div className="flex items-center justify-center mt-4 px-16 gap-y-8 flex-wrap">
         {skills.map((skill, i) => (
           <SkillsBelt skill={skill} key={i} />
         ))}
       </div>
-      <div className="flex flex-col items-center">
-        <span className="mt-10 text-gray-800 dark:text-gray-100 text-lg">
+      <div className="mt-16 flex flex-col items-center">
+        <span className="text-gray-800 dark:text-gray-100 text-lg">
           {t("skills.other")}
         </span>
       </div>
-      <div className="flex items-center justify-center flex-wrap">
+      <div className="flex items-center justify-center mt-4 px-16 gap-y-8 flex-wrap">
         {secondSkills.map((skill, i) => (
           <SkillsBelt skill={skill} key={i} />
         ))}

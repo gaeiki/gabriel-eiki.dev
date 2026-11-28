@@ -1,9 +1,15 @@
 [
     {
-      "name": "Python",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
-      "mainColor": "#407DAF",
-      "level": ""
+      "name": "GitLab",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg",
+      "mainColor": "#E24329",
+      "level": 80
+    },
+    {
+      "name": "Bitbucket",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bitbucket/bitbucket-original.svg",
+      "mainColor": "#2684FF",
+      "level": 80
     },
     {
       "name": "JQuery",
