@@ -36,7 +36,7 @@ export default function Navbar() {
           <div className="hidden md:flex items-center gap-4 px-7">
             <LanguageSelector />
             <div className="hover:scale-110 duration-300">
-              <ToggleTheme display={true} />
+              <ToggleTheme />
             </div>
           </div>
 
@@ -68,7 +68,7 @@ export default function Navbar() {
                 <LanguageSelector isMobile={true} />
               </li>
               <li className="px-6">
-                <ToggleTheme display={false} />
+                <ToggleTheme />
               </li>
             </ul>
           </div>
