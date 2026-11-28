@@ -106,7 +106,7 @@ export default function ExperienceCard({ experience, index }) {
           </p>
 
           {/* Resumo */}
-          <p className="mt-3 text-sm md:text-[15px] text-gray-700 dark:text-gray-200 leading-relaxed">
+          <p className="mt-3 text-justify text-sm md:text-[15px] text-gray-700 dark:text-gray-200 leading-relaxed">
             {t(`experience.items.${experience.id}.summary`)}
           </p>
 
