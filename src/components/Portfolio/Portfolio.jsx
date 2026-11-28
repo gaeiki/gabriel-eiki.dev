@@ -6,7 +6,10 @@ export default function Portfolio() {
   const { t } = useTranslation();
 
   return (
-    <section id="portfolio" className="p-10 py-12">
+    <section
+      id="portfolio"
+      className="p-10 py-12 bg-light-200 dark:bg-dark-200 duration-300"
+    >
       <div className="flex flex-col items-center">
         <h3 className="titulo-secao">{t("portfolio.title")}</h3>
       </div>

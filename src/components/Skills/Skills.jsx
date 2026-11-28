@@ -7,10 +7,7 @@ export default function Skills() {
   const { t } = useTranslation();
 
   return (
-    <section
-      id="skills"
-      className="p-10 py-12 bg-light-200 dark:bg-dark-200 duration-300"
-    >
+    <section id="skills" className="p-10 py-12">
       <div className="flex flex-col items-center">
         <h3 className="titulo-secao">{t("skills.title")}</h3>
         <span className="mt-3 text-gray-800 dark:text-gray-100 text-lg">
