@@ -1,33 +1,32 @@
 [
-    {
-      "name": "GitLab",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg",
-      "mainColor": "#E24329",
-      "level": 80
-    },
-    {
-      "name": "Bitbucket",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bitbucket/bitbucket-original.svg",
-      "mainColor": "#2684FF",
-      "level": 80
-    },
-    {
-      "name": "JQuery",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-plain.svg",
-      "mainColor": "#0868AC",
-      "level": 80
-    },
-    {
-      "name": "Tailwind",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
-      "mainColor": "#38B2AC",
-      "level": 60
-    },
-    {
-      "name": "Illustrator",
-      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg",
-      "mainColor": "#1E293B",
-      "level": ""
-    }
-    
-  ]
+  {
+    "name": "GitLab",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg",
+    "mainColor": "#E24329",
+    "level": 80
+  },
+  {
+    "name": "Bitbucket",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bitbucket/bitbucket-original.svg",
+    "mainColor": "#2684FF",
+    "level": 80
+  },
+  {
+    "name": "JQuery",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-plain.svg",
+    "mainColor": "#0868AC",
+    "level": 80
+  },
+  {
+    "name": "Tailwind",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
+    "mainColor": "#38B2AC",
+    "level": 60
+  },
+  {
+    "name": "Illustrator",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-original.svg",
+    "mainColor": "#1E293B",
+    "level": ""
+  }
+]
