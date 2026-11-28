@@ -1,46 +1,25 @@
 import { MoonIcon, SunIcon } from "@heroicons/react/24/solid";
-import { useEffect } from "react";
+import { useTranslation } from "react-i18next";
+import { useTheme } from "../../context/ThemeContext";
 
-export default function ToggleTheme({ display }) {
-  const systemPreferences = window.matchMedia(
-    "(prefers-color-scheme: no-preference)"
-  ).matches;
-  
-  const pageClasses = document.documentElement.classList;
+export default function ToggleTheme() {
+  const { theme, toggleTheme } = useTheme();
+  const { t } = useTranslation();
 
-  useEffect(() => {
-    systemPreferences && pageClasses.add("dark");
-  });
-
-  const toggle = () => {
-    document.documentElement.classList.toggle("dark");
-  };
+  const isDark = theme === "dark";
 
   return (
-    <>
-      {display ? (
-        <div className="hidden sm:block">
-          <MoonIcon
-            className="h-9 text-gray-100 hidden md:block dark:hidden cursor-pointer"
-            onClick={toggle}
-          />
-          <SunIcon
-            className=" h-9 text-gray-100 hidden md:dark:block cursor-pointer"
-            onClick={toggle}
-          />
-        </div>
+    <button
+      type="button"
+      onClick={toggleTheme}
+      aria-label={isDark ? t("theme.switchToLight") : t("theme.switchToDark")}
+      className="flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-sky-500/50 rounded-lg p-1"
+    >
+      {isDark ? (
+        <SunIcon className="h-9 text-gray-100 cursor-pointer" />
       ) : (
-        <div>
-          <MoonIcon
-            className="h-9 text-gray-100 block dark:hidden cursor-pointer"
-            onClick={toggle}
-          />
-          <SunIcon
-            className=" h-9 text-gray-100 hidden dark:block cursor-pointer"
-            onClick={toggle}
-          />
-        </div>
+        <MoonIcon className="h-9 text-gray-100 cursor-pointer" />
       )}
-    </>
+    </button>
   );
 }
