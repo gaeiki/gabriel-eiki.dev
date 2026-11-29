@@ -1,86 +1,186 @@
 <h1 align="center">
-    Portolio Gabriel Eiki
+  Portfólio — Gabriel Eiki Oshiro
 </h1>
 
+<p align="center">
+  Aplicação web de portfólio pessoal desenvolvida com <strong>React</strong>, <strong>Vite</strong> e <strong>Tailwind CSS</strong>, com suporte a múltiplos idiomas, temas dinâmicos e pipeline automatizado de qualidade.
+</p>
 
 <p align="center">
- <a href="#-about-the-project">About</a> •
- <a href="#-functionalities">Functionalities</a> •
- <a href="#-layout">Layout</a> •
- <a href="#-technologies">Technologies</a> •
- <a href="#-author">Author</a>
- <!-- <a href="#user-content--licença">Licence</a> -->
+  <a href="https://github.com/gaeiki/gabriel-eiki.dev/actions/workflows/ci.yml">
+    <img src="https://github.com/gaeiki/gabriel-eiki.dev/actions/workflows/ci.yml/badge.svg" alt="CI Status" />
+  </a>
+  <a href="https://gabriel-eiki-dev.vercel.app/">
+    <img src="https://img.shields.io/badge/Deploy-Vercel-000000?logo=vercel&logoColor=white" alt="Vercel Deploy" />
+  </a>
+  <img src="https://img.shields.io/badge/React-18.2-61DAFB?logo=react&logoColor=black" alt="React 18" />
+  <img src="https://img.shields.io/badge/Vite-4.2-646CFF?logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-3.2-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-
-## 💻 About the project
-<p align="justify">
-🚀 Página de portfólio pessoal desse autor. Nessa página é possível encontrar informações pessoais do desenvolvedor, uma seção com o porfólio de projetos, habilidades e contato.
-<br> Aqui, foi desenvolvida uma aplicação responsiva utilizando a biblioteca do ReactJS, com JavaScript, e com o Vite para a criação do projeto e suas dependências. Além disso foi utilizado o Tailwind e suas classes utilitárias para construir a estilização de toda a página.
+<p align="center">
+  <a href="#-sobre-o-projeto">Sobre</a> •
+  <a href="#-demonstração">Demonstração</a> •
+  <a href="#-funcionalidades">Funcionalidades</a> •
+  <a href="#-tecnologias">Tecnologias</a> •
+  <a href="#-estrutura-do-projeto">Estrutura</a> •
+  <a href="#-como-executar">Como Executar</a> •
+  <a href="#-qualidade-e-cicd">Qualidade & CI/CD</a> •
+  <a href="#-autor">Autor</a>
 </p>
----
-
-## 🌐 Access the project
-https://gabriel-eiki-dev.vercel.app/
-
-## ⚙️ Functionalities
-
-- [x] Troca de tema Light &Dark;
-- [x] Responsividade;
-- [x] Type Writer;
-
-### Soon
-
-- [ ] Bot para envio de mensagens;
 
 ---
-<!-- 
-## 🎨 Layout
-O layout da aplicação está disponível no Figma:
-<a href="https://www.figma.com/file/T6BLI1HfB81eYOiVgpqQz7/Projeto-Intro-ao-React?node-id=134%3A143&t=KXPt5lcuH7wDCgvE-0">
-  <img alt="" src="https://img.shields.io/badge/Acessar%20Layout%20-Figma-%2304D361">
-</a> -->
 
-#### 🧭 Running the application
+## 💻 Sobre o Projeto
+
+Este repositório contém o código-fonte do meu portfólio profissional, projetado para apresentar minha trajetória na engenharia e no desenvolvimento de software, experiências profissionais, projetos desenvolvidos, habilidades técnicas e canais de contato.
+
+A aplicação foi construída com foco em **performance**, **acessibilidade**, **responsividade** e **boas práticas de engenharia de software**, contando com internacionalização completa (Português, Inglês e Espanhol), detecção automática de preferências do sistema operacional e integração contínua via GitHub Actions.
+
+---
+
+## 🌐 Demonstração
+
+Acesse a versão em produção hospedada na Vercel:
+
+👉 **[https://gabriel-eiki-dev.vercel.app/](https://gabriel-eiki-dev.vercel.app/)**
+
+---
+
+## ⚙️ Funcionalidades
+
+- **Temas Light & Dark Inteligentes**:
+  - Reconhecimento automático da preferência do sistema operacional (`prefers-color-scheme`) no primeiro acesso.
+  - Alternância manual com persistência em `localStorage` e script anti-FOUC (*Flash of Unstyled Content*) no carregamento inicial.
+- **Internacionalização (i18n)**:
+  - Tradução completa para **Português (`PT`)**, **Inglês (`EN`)** e **Espanhol (`ES`)** utilizando `i18next` e `react-i18next`.
+  - Detecção automática do idioma configurado no navegador e seletor com bandeiras em SVG compatíveis com qualquer sistema operacional.
+- **Linha do Tempo de Experiência Profissional**:
+  - Layout em timeline alternada no desktop e vertical no mobile, com animações suaves acionadas pelo scroll via `IntersectionObserver` (respeitando `prefers-reduced-motion`).
+- **Vitrine de Projetos & Habilidades**:
+  - Exibição em grid no desktop e carrossel interativo (`Swiper`) em dispositivos móveis, com links diretos para código-fonte e demonstração.
+- **Design Responsivo**:
+  - Interface adaptada para diferentes tamanhos de tela, com barra de navegação desktop e menu lateral (*drawer*) para mobile.
+
+---
+
+## 🛠 Tecnologias
+
+### Front-end & UI
+- **[React 18](https://react.dev/)** — Biblioteca para construção da interface de usuário
+- **[Vite](https://vitejs.dev/)** — Bundler e servidor de desenvolvimento rápido
+- **[Tailwind CSS](https://tailwindcss.com/)** — Estilização utilitária e sistema de temas (`darkMode: "class"`)
+- **[Heroicons](https://heroicons.com/)** & **[React Icons](https://react-icons.github.io/react-icons/)** — Ícones vetoriais
+- **[Swiper](https://swiperjs.com/)** — Carrossel touch responsivo na visualização mobile de projetos
+- **[Typewriter Effect](https://github.com/tameemsafi/typewriterjs)** — Efeito de digitação na seção inicial
+
+### Internacionalização
+- **[i18next](https://www.i18next.com/)** & **[react-i18next](https://react.i18next.com/)** — Gerenciamento de traduções
+- **[i18next-browser-languagedetector](https://github.com/i18next/i18next-browser-languageDetector)** — Detecção de idioma no navegador e cache em `localStorage`
+
+### Qualidade, Testes & CI/CD
+- **[ESLint 9](https://eslint.org/)** — Análise estática de código (Flat Config) com plugins para React, React Hooks e React Refresh
+- **[Vitest](https://vitest.dev/)**, **[React Testing Library](https://testing-library.com/docs/react-testing-library/intro/)** & **[jsdom](https://github.com/jsdom/jsdom)** — Testes unitários, de componentes e de integridade
+- **[GitHub Actions](https://github.com/features/actions)** — Pipeline de Integração Contínua
+
+---
+
+## 📂 Estrutura do Projeto
+
+```text
+gabriel-eiki.dev/
+├── .github/
+│   └── workflows/
+│       └── ci.yml                 # Pipeline de CI (Lint, Test & Build)
+├── src/
+│   ├── assets/                    # Imagens, ilustrações SVG e currículo em PDF
+│   ├── components/                # Componentes React organizados por seção
+│   │   ├── About/                 # Seção Sobre Mim e download do currículo
+│   │   ├── Contact/               # Canais de contato e redes sociais
+│   │   ├── Experience/            # Linha do tempo de Experiência Profissional
+│   │   ├── Footer/                # Rodapé da aplicação
+│   │   ├── Home/                  # Seção principal (Hero + Typewriter)
+│   │   ├── LanguageSelector/      # Seletor de idiomas (PT/EN/ES) com bandeiras SVG
+│   │   ├── Navbar/ & NavLinks/    # Navegação desktop e menu lateral mobile
+│   │   ├── Portfolio/             # Seção de projetos (Desktop + Mobile Swiper)
+│   │   ├── Skills/ & SkillsBelt/  # Seção de habilidades técnicas
+│   │   └── ToggleTheme/           # Botão de alternância de tema Light/Dark
+│   ├── context/                   # Contexto global e hook de gerenciamento de tema
+│   ├── i18n/                      # Configuração do i18next e arquivos de tradução (pt, en, es)
+│   ├── json/                      # Dados estruturados de projetos e habilidades
+│   └── test/                      # Configuração e suítes de testes automatizados (Vitest)
+├── eslint.config.js               # Configuração do ESLint (Flat Config)
+├── index.html                     # Documento HTML principal com script anti-FOUC
+├── tailwind.config.cjs            # Configuração de tema e escalas de cores do Tailwind
+└── vite.config.js                 # Configuração do Vite e do Vitest
+```
+
+---
+
+## 🧭 Como Executar
+
+### Pré-requisitos
+- **[Node.js](https://nodejs.org/)** (versão 18+ recomendada) e **npm**
+
+### Passo a passo
 
 ```bash
-# Clone este repositório
-$ git clone https://github.com/gaeiki/gabriel-eiki.dev.git
-# Acesse a pasta do projeto no seu terminal/cmd
-$ cd gabriel-eiki
-# Instale as dependências
-$ npm install
-# Execute a aplicação em modo de desenvolvimento
-$ npm run dev
-# A aplicação será aberta na porta:127.0.0.1:5173 - acesse http://127.0.0.1:5173/ (ou outra)
+# 1. Clone o repositório
+git clone https://github.com/gaeiki/gabriel-eiki.dev.git
+
+# 2. Acesse a pasta do projeto
+cd gabriel-eiki.dev
+
+# 3. Instale as dependências
+npm install
+
+# 4. Inicie o servidor de desenvolvimento
+npm run dev
 ```
----
 
-## 🛠 Technologies
+A aplicação estará disponível em `http://localhost:5173/`.
 
-As seguintes ferramentas foram usadas na construção do projeto:
+### Scripts disponíveis
 
-#### **Website**
-
-- **[ReactJS](https://reactjs.org/)**
-- **[Vite](https://vitejs.dev/)**
-- **[TailWind](https://tailwindcss.com/)**
-
-#### **Utilities**
-
-
-- Editor: **[Visual Studio Code](https://code.visualstudio.com/)**
-- Documentação do React: **[React Documentation](https://create-react-app.dev/docs/adding-a-stylesheet/)**
+| Comando | Descrição |
+| :--- | :--- |
+| `npm run dev` | Inicia o servidor de desenvolvimento do Vite com Hot Module Replacement (HMR) |
+| `npm run build` | Gera o bundle otimizado para produção na pasta `dist/` |
+| `npm run preview` | Serve localmente o build de produção gerado em `dist/` |
+| `npm run lint` | Executa a análise estática de código com ESLint em todo o repositório |
+| `npm test` | Executa todas as suítes de testes automatizados com Vitest |
+| `npm run test:watch` | Executa o Vitest em modo interativo (*watch mode*) |
 
 ---
 
-## Author
+## ✅ Qualidade e CI/CD
 
-<a href="https://www.instagram.com/gaeiki/">
- <img style="border-radius: 100%;" src="https://avatars.githubusercontent.com/u/64814663?v=4" width="100px;" alt=""/>
- <br />
- <sub><b>Gabriel Eiki</b></sub></a> <a href="https://www.linkedin.com/in/gabriel-eiki-oshiro-07b324b0/" title="Gabriel Eiki Oshiro">🚀</a>
- <br />
+O repositório conta com um workflow de Integração Contínua em [`.github/workflows/ci.yml`](.github/workflows/ci.yml) executado automaticamente a cada `push` ou `pull_request` para a branch `main`. O pipeline valida três etapas obrigatórias:
 
-[![Linkedin Badge](https://img.shields.io/badge/-GabrielEiki-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/ne%C3%ADlton-seguins-bb8786a6/)](https://www.linkedin.com/in/gabriel-eiki-oshiro-07b324b0/)
-[![Github Badge](https://img.shields.io/badge/-GabrielEiki-161b22?style=flat-square&logo=Github&logoColor=white&link=https://github.com/gaeiki)](https://github.com/gaeiki)
+1. **Lint (`npm run lint`)**: verifica padrões de código, regras dos Hooks do React, compatibilidade com Fast Refresh e ausência de variáveis/imports não utilizados.
+2. **Testes Automatizados (`npm test`)**:
+   - Paridade e integridade das chaves de tradução entre `pt.json`, `en.json` e `es.json`.
+   - Integridade dos dados de projetos, habilidades e escalas de cores do Tailwind.
+   - Detecção automática de tema do sistema, persistência em `localStorage` e prevenção de regressões no menu mobile.
+   - Renderização e interatividade do seletor de idiomas e da seção de experiência profissional.
+3. **Build (`npm run build`)**: garante que o pacote de produção e todos os assets compilam sem erros.
+
+---
+
+## 👤 Autor
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/gaeiki">
+        <img src="https://avatars.githubusercontent.com/u/64814663?v=4" width="100px;" alt="Gabriel Eiki Oshiro" style="border-radius: 50%;" />
+        <br />
+        <sub><b>Gabriel Eiki Oshiro</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel_Eiki_Oshiro-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-eiki-oshiro-07b324b0/)
+[![GitHub](https://img.shields.io/badge/GitHub-gaeiki-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gaeiki)
+[![Gmail](https://img.shields.io/badge/Email-gabueiki96%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gabueiki96@gmail.com)
