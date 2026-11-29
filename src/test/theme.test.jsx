@@ -130,10 +130,18 @@ describe("Gerenciamento de Tema (ThemeContext, ToggleTheme e Navbar mobile)", ()
     const mobileMenuToggle = container.querySelector(".md\\:hidden.cursor-pointer");
     expect(mobileMenuToggle).not.toBeNull();
 
-    await user.click(mobileMenuToggle);
-    expect(document.documentElement.classList.contains("dark")).toBe(false);
+    // Verifica que o drawer mobile possui overflow-hidden para evitar vazamento lateral de ícones
+    const mobileDrawer = container.querySelector("div[aria-hidden]");
+    expect(mobileDrawer).not.toBeNull();
+    expect(mobileDrawer.className).toContain("overflow-hidden");
+    expect(mobileDrawer).toHaveAttribute("aria-hidden", "true");
 
     await user.click(mobileMenuToggle);
     expect(document.documentElement.classList.contains("dark")).toBe(false);
+    expect(mobileDrawer).toHaveAttribute("aria-hidden", "false");
+
+    await user.click(mobileMenuToggle);
+    expect(document.documentElement.classList.contains("dark")).toBe(false);
+    expect(mobileDrawer).toHaveAttribute("aria-hidden", "true");
   });
 });

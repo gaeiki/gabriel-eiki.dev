@@ -14,7 +14,7 @@ export default function Skills() {
           {t("skills.proficiency")}
         </span>
       </div>
-      <div className="flex items-center justify-center mt-4 px-16 gap-y-8 flex-wrap">
+      <div className="flex items-center justify-center mt-4 px-4 gap-y-8 flex-wrap">
         {skills.map((skill, i) => (
           <SkillsBelt skill={skill} key={i} />
         ))}
@@ -24,7 +24,7 @@ export default function Skills() {
           {t("skills.other")}
         </span>
       </div>
-      <div className="flex items-center justify-center mt-4 px-16 gap-y-8 flex-wrap">
+      <div className="flex items-center justify-center mt-4 px-4 gap-y-8 flex-wrap">
         {secondSkills.map((skill, i) => (
           <SkillsBelt skill={skill} key={i} />
         ))}
