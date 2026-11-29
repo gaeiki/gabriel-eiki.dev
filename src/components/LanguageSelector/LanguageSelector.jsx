@@ -125,24 +125,24 @@ export default function LanguageSelector({ isMobile = false }) {
 
   if (isMobile) {
     return (
-      <div className="flex items-center gap-2 py-2">
-        <span className="text-sm text-gray-300 flex items-center gap-1">
+      <div className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2 py-2 max-w-full">
+        <span className="text-sm text-gray-300 flex items-center shrink-0">
           <GlobeAltIcon className="w-5 h-5 text-sky-400" />
         </span>
-        <div className="flex gap-2">
+        <div className="flex flex-wrap justify-end gap-1.5 sm:gap-2">
           {languages.map(({ code, label, fullName, Flag }) => (
             <button
               key={code}
               type="button"
               onClick={() => handleLanguageChange(code)}
-              className={`px-2.5 py-1 text-sm rounded-md transition-all duration-200 flex items-center gap-1.5 font-medium border ${
+              className={`px-2 py-1 text-xs sm:text-sm rounded-md transition-all duration-200 flex items-center gap-1 font-medium border ${
                 currentLangCode === code
                   ? "bg-sky-600/30 border-sky-400 text-sky-300 font-bold shadow-sm"
                   : "border-gray-600/40 text-gray-300 hover:border-sky-400/60 hover:text-white"
               }`}
               title={fullName}
             >
-              <Flag className="w-5 h-3.5 rounded-[2px] shrink-0 shadow-sm" />
+              <Flag className="w-4 h-3 sm:w-5 sm:h-3.5 rounded-[2px] shrink-0 shadow-sm" />
               <span>{label}</span>
             </button>
           ))}

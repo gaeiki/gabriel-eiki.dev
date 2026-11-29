@@ -53,22 +53,25 @@ export default function Navbar() {
 
           {/* Menu Lateral Mobile */}
           <div
-            className={`md:hidden fixed w-2/3 h-screen px-7 py-2 top-0 right-0 bg-light-300 dark:bg-dark-300 duration-300 z-[998] shadow-2xl ${
-              openMenu ? "translate-x-0" : "translate-x-full"
+            aria-hidden={!openMenu}
+            className={`md:hidden fixed w-3/4 sm:w-2/3 max-w-xs h-screen px-5 sm:px-7 py-2 top-0 right-0 bg-light-300 dark:bg-dark-300 duration-300 z-[998] overflow-hidden ${
+              openMenu
+                ? "translate-x-0 shadow-2xl"
+                : "translate-x-full pointer-events-none"
             }`}
           >
             <ul className="flex flex-col justify-center items-end h-full gap-8 py-2 text-xl">
               {menuLinks.map((menu, i) => (
-                <li key={i} className="px-6 text-gray-100 hover:text-[#9346bc]">
+                <li key={i} className="px-2 sm:px-6 text-gray-100 hover:text-[#9346bc]">
                   <a onClick={() => setOpenMenu(false)} href={menu.link}>
                     {menu.name}
                   </a>
                 </li>
               ))}
-              <li className="px-6">
+              <li className="px-2 sm:px-6 max-w-full">
                 <LanguageSelector isMobile={true} />
               </li>
-              <li className="px-6">
+              <li className="px-2 sm:px-6">
                 <ToggleTheme />
               </li>
             </ul>
