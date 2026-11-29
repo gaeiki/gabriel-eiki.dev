@@ -2,6 +2,11 @@
     Portolio Gabriel Eiki
 </h1>
 
+<p align="center">
+  <a href="https://github.com/gaeiki/gabriel-eiki.dev/actions/workflows/ci.yml">
+    <img src="https://github.com/gaeiki/gabriel-eiki.dev/actions/workflows/ci.yml/badge.svg" alt="CI Status" />
+  </a>
+</p>
 
 <p align="center">
  <a href="#-about-the-project">About</a> •
@@ -25,9 +30,12 @@ https://gabriel-eiki-dev.vercel.app/
 
 ## ⚙️ Functionalities
 
-- [x] Troca de tema Light &Dark;
+- [x] Troca de tema Light & Dark (com detecção automática da preferência do sistema);
+- [x] Internacionalização (PT, EN e ES) com `i18next`;
+- [x] Linha do tempo de Experiência Profissional com animações no scroll;
 - [x] Responsividade;
 - [x] Type Writer;
+- [x] Pipeline CI com ESLint, testes automatizados (Vitest) e validação de build;
 
 ### Soon
 
@@ -53,6 +61,15 @@ $ npm install
 # Execute a aplicação em modo de desenvolvimento
 $ npm run dev
 # A aplicação será aberta na porta:127.0.0.1:5173 - acesse http://127.0.0.1:5173/ (ou outra)
+
+# Executar verificação estática de código (ESLint)
+$ npm run lint
+
+# Executar suíte de testes automatizados (Vitest)
+$ npm test
+
+# Gerar build de produção
+$ npm run build
 ```
 ---
 
