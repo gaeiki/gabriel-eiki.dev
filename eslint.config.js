@@ -47,6 +47,12 @@ export default [
     },
   },
   {
+    files: ["vite.config.js", "eslint.config.js"],
+    languageOptions: {
+      globals: globals.node,
+    },
+  },
+  {
     files: ["**/*.cjs"],
     languageOptions: {
       sourceType: "commonjs",
